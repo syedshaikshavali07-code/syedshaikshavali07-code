@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Syed Shaik Shavali 👋
 
-<!--
-**syedshaikshavali07-code/syedshaikshavali07-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### HR Professional | Aspiring People Analyst
 
-Here are some ideas to get you started:
+I work in Human Resources and I'm building my skills in **People Analytics**:
+using data to understand attrition, hiring, pay equity and employee engagement,
+and turning those insights into better people decisions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Skills I'm building
+- **Excel**: pivot tables, lookups, HR dashboards
+- **SQL**: querying and analysing employee data
+- **Power BI**: interactive HR dashboards
+- **Python**: pandas, data cleaning, visualisation
+- **Statistics**: hypothesis testing, regression
+
+### 📊 Projects (in progress)
+| Project | Focus | Tools |
+| --- | --- | --- |
+| HR Headcount & Attrition Dashboard | Workforce overview and exit trends | Excel, SQL, Power BI |
+| Employee Attrition Analysis & Risk Model | Why people leave and who is at risk | Python |
+| Recruitment Funnel Analysis | Hiring stages, conversion and source quality | SQL, Power BI |
+| Pay Equity Analysis | Fair pay across gender, grade and experience | Python, Statistics |
+
+### 🌱 Currently
+Following a structured 24-week People Analytics learning plan, one hour a day.
+
+### 📫 Connect with me
+Let's connect on LinkedIn *(link coming soon)*.
